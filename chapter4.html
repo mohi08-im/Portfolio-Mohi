@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 4: Web Design &amp; HTML | HSC ICT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-orbs">
+        <div class="bg-orb"></div>
+        <div class="bg-orb"></div>
+        <div class="bg-orb"></div>
+        <div class="bg-orb"></div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="nav-logo">MR.</a>
+        <ul class="nav-links">
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#hsc">HSC Course</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-close" id="mobileClose" aria-label="Close menu">&times;</button>
+        <a href="index.html#about" class="mobile-link">About</a>
+        <a href="index.html#skills" class="mobile-link">Skills</a>
+        <a href="index.html#projects" class="mobile-link">Projects</a>
+        <a href="index.html#hsc" class="mobile-link">HSC Course</a>
+        <a href="index.html#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <section class="chapter-hero">
+        <div class="container">
+            <a href="index.html#hsc" class="back-link">← Back to HSC Course</a>
+            <div class="chapter-hero-content">
+                <div class="chapter-badge">Chapter 04</div>
+                <h1>Introduction to Web Design &amp; HTML</h1>
+                <p>Website structure, HTML elements, links, images, tables and publishing.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="chapter-content">
+        <div class="container">
+            <div class="lessons-list">
+                <h2 class="lessons-title">📚 Lessons</h2>
+                <div class="lesson-item">
+                    <div class="lesson-number">01</div>
+                    <div class="lesson-info">
+                        <h3>Web Design Basics</h3>
+                        <p>Websites, domains, browsers, servers and website structure.</p>
+                    </div>
+                </div>
+                <div class="lesson-item">
+                    <div class="lesson-number">02</div>
+                    <div class="lesson-info">
+                        <h3>HTML Essentials</h3>
+                        <p>HTML elements, headings, formatting, lists and hyperlinks.</p>
+                    </div>
+                </div>
+                <div class="lesson-item">
+                    <div class="lesson-number">03</div>
+                    <div class="lesson-info">
+                        <h3>Images, Tables &amp; Publishing</h3>
+                        <p>Adding images, building tables, styling pages and publishing.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chapter-nav">
+                <a href="chapter3.html" class="btn btn-secondary">← Previous</a>
+                <a href="chapter5.html" class="btn btn-primary">Next Chapter →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Mohiuddin | HSC ICT Instructor</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
